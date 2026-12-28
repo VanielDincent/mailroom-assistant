@@ -2,13 +2,13 @@
 
 Reads scanned letters from government agencies, sorts them by what needs to happen next, and fetches the ones that are only available on an online portal.
 
+> **Current status: this project uses fake data.** All letters, people, companies, agencies and logins are made up, and the portals are practice websites that run on your own computer. So far it has only been run with the practice answer key. The step where Claude reads the letters is written, but it has not been run on them yet.
+
 **The problem:** a company that handles unemployment claims for many employers gets a large amount of mail. Many letters only say "sign in to see the document", and each employer has its own login. Someone has to open, read and sign in for each one.
 
 **The idea:** let AI do the reading, let simple rules do the sorting, and sign in once for each group of letters instead of once for each letter.
 
 ![How a letter moves through the program](docs/diagrams/1-overview.png)
-
-All letters, people, companies, agencies and logins in this project are made up.
 
 ## Run it
 
