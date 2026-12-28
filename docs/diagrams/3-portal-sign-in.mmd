@@ -1,0 +1,16 @@
+sequenceDiagram
+    participant W as portal_worker.py
+    participant L as portals.json
+    participant P as Agency portal
+    participant O as output/documents
+    Note over W,P: One group = same portal and same client
+    W->>L: Get this client's login
+    L-->>W: Username and password
+    W->>P: Sign in once
+    P-->>W: Signed in
+    loop Every letter in the group
+        W->>P: Enter the access code
+        P-->>W: Document
+        W->>O: Save it
+    end
+    Note over W,P: Claude is not involved here and never sees a password

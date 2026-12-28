@@ -1,0 +1,15 @@
+flowchart LR
+    A["Scanned letters<br/>letters/"] --> B["Read<br/>reader.py<br/>uses Claude"]
+    B --> C["Sort<br/>sorter.py"]
+    C -->|portal needed| D["Fetch<br/>portal_worker.py<br/>one sign-in per group"]
+    C -->|unclear or risky| H["A person decides"]
+    C -->|reply by post, or file away| E
+    D --> E["Work list<br/>report.py"]
+    D -->|sign-in or download fails| H
+    H --> E
+    classDef ai fill:#e6dcf7,stroke:#6b4fa0,color:#1c2733
+    classDef human fill:#fde8c8,stroke:#b5741a,color:#1c2733
+    classDef code fill:#dcecf7,stroke:#3a6f94,color:#1c2733
+    class B ai
+    class H human
+    class A,C,D,E code

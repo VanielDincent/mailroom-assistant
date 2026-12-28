@@ -1,0 +1,29 @@
+{
+  "northstate-claims.example": {
+    "name": "North State Employer Portal",
+    "url": "http://127.0.0.1:8001",
+    "logins": {
+      "Harbor Foods Inc.": {"username": "harbor-ns", "password": "practice-ns-1"},
+      "Summit Retail Group": {"username": "summit-ns", "password": "practice-ns-2"},
+      "Bluebird Logistics": {"username": "bluebird-ns", "password": "practice-ns-3"}
+    }
+  },
+  "lakeland-ui.example": {
+    "name": "Lakeland Employer Services",
+    "url": "http://127.0.0.1:8002",
+    "logins": {
+      "Harbor Foods Inc.": {"username": "harbor-lk", "password": "practice-lk-1"},
+      "Summit Retail Group": {"username": "summit-lk", "password": "practice-lk-2"},
+      "Bluebird Logistics": {"username": "bluebird-lk", "password": "practice-lk-3"}
+    }
+  },
+  "pineridge-portal.example": {
+    "name": "Pine Ridge Online",
+    "url": "http://127.0.0.1:8003",
+    "logins": {
+      "Harbor Foods Inc.": {"username": "harbor-pr", "password": "practice-pr-1"},
+      "Summit Retail Group": {"username": "summit-pr", "password": "practice-pr-2"},
+      "Bluebird Logistics": {"username": "bluebird-pr", "password": "practice-pr-3"}
+    }
+  }
+}

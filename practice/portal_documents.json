@@ -1,0 +1,107 @@
+{
+  "2533-5422": {
+    "host": "lakeland-ui.example",
+    "client": "Bluebird Logistics",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Bluebird Logistics\nClaimant: Colleen Burke\nReference: H2153650\nResponse due: 2027-01-13\n"
+  },
+  "3363-9858": {
+    "host": "northstate-claims.example",
+    "client": "Harbor Foods Inc.",
+    "text": "North State Department of Labor\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Harbor Foods Inc.\nClaimant: Tom Becker\nReference: E8031986\nResponse due: 2027-01-15\n"
+  },
+  "7428-7521": {
+    "host": "pineridge-portal.example",
+    "client": "Bluebird Logistics",
+    "text": "Pine Ridge Workforce Agency\nNOTICE OF DETERMINATION\n\nEmployer: Bluebird Logistics\nClaimant: Peter Nowak\nReference: A8661210\nResponse due: 2027-01-07\n"
+  },
+  "9711-8005": {
+    "host": "northstate-claims.example",
+    "client": "Bluebird Logistics",
+    "text": "North State Department of Labor\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Bluebird Logistics\nClaimant: Aaron Holt\nReference: D9328453\nResponse due: 2027-01-09\n"
+  },
+  "7804-6878": {
+    "host": "lakeland-ui.example",
+    "client": "Harbor Foods Inc.",
+    "text": "Lakeland Employment Commission\nNOTICE OF TELEPHONE HEARING\n\nEmployer: Harbor Foods Inc.\nClaimant: Hannah Stowe\nReference: G5671130\nResponse due: 2027-01-13\n"
+  },
+  "2199-2934": {
+    "host": "lakeland-ui.example",
+    "client": "Summit Retail Group",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Joanna Pike\nReference: H5830794\nResponse due: 2027-01-13\n"
+  },
+  "3945-4999": {
+    "host": "lakeland-ui.example",
+    "client": "Summit Retail Group",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Mei Tanaka\nReference: E5167906\nResponse due: 2027-01-13\n"
+  },
+  "2013-7499": {
+    "host": "pineridge-portal.example",
+    "client": "Bluebird Logistics",
+    "text": "Pine Ridge Workforce Agency\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Bluebird Logistics\nClaimant: Priya Raman\nReference: B4745328\nResponse due: 2027-01-08\n"
+  },
+  "2271-6140": {
+    "host": "northstate-claims.example",
+    "client": "Summit Retail Group",
+    "text": "North State Department of Labor\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Samir Haddad\nReference: G1657788\nResponse due: 2027-01-07\n"
+  },
+  "7851-2144": {
+    "host": "northstate-claims.example",
+    "client": "Harbor Foods Inc.",
+    "text": "North State Department of Labor\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Harbor Foods Inc.\nClaimant: Marcus Oyelaran\nReference: B8275367\nResponse due: 2027-01-09\n"
+  },
+  "5662-7320": {
+    "host": "pineridge-portal.example",
+    "client": "Bluebird Logistics",
+    "text": "Pine Ridge Workforce Agency\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Bluebird Logistics\nClaimant: Derek Vaughn\nReference: E8476611\nResponse due: 2027-01-05\n"
+  },
+  "9134-2320": {
+    "host": "lakeland-ui.example",
+    "client": "Harbor Foods Inc.",
+    "text": "Lakeland Employment Commission\nNOTICE OF TELEPHONE HEARING\n\nEmployer: Harbor Foods Inc.\nClaimant: Luis Cabrera\nReference: G7559047\nResponse due: 2027-01-16\n"
+  },
+  "3924-8109": {
+    "host": "northstate-claims.example",
+    "client": "Summit Retail Group",
+    "text": "North State Department of Labor\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Amy Sorensen\nReference: D9020058\nResponse due: 2027-01-10\n"
+  },
+  "2103-4420": {
+    "host": "northstate-claims.example",
+    "client": "Summit Retail Group",
+    "text": "North State Department of Labor\nNOTICE OF DETERMINATION\n\nEmployer: Summit Retail Group\nClaimant: Tasha Greene\nReference: A4197897\nResponse due: 2027-01-18\n"
+  },
+  "9088-1965": {
+    "host": "lakeland-ui.example",
+    "client": "Summit Retail Group",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Nadia Petrov\nReference: C2964541\nResponse due: 2027-01-09\n"
+  },
+  "7864-9758": {
+    "host": "pineridge-portal.example",
+    "client": "Summit Retail Group",
+    "text": "Pine Ridge Workforce Agency\nNOTICE OF TELEPHONE HEARING\n\nEmployer: Summit Retail Group\nClaimant: Grace Lindqvist\nReference: A3444044\nResponse due: 2027-01-10\n"
+  },
+  "4800-4822": {
+    "host": "lakeland-ui.example",
+    "client": "Harbor Foods Inc.",
+    "text": "Lakeland Employment Commission\nNOTICE OF TELEPHONE HEARING\n\nEmployer: Harbor Foods Inc.\nClaimant: Omar Siddiqui\nReference: C3538365\nResponse due: 2027-01-06\n"
+  },
+  "3478-9791": {
+    "host": "northstate-claims.example",
+    "client": "Harbor Foods Inc.",
+    "text": "North State Department of Labor\nNOTICE OF DETERMINATION\n\nEmployer: Harbor Foods Inc.\nClaimant: Ivan Morales\nReference: B1003913\nResponse due: 2027-01-17\n"
+  },
+  "2391-3602": {
+    "host": "lakeland-ui.example",
+    "client": "Summit Retail Group",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Summit Retail Group\nClaimant: Jamal Porter\nReference: H7734153\nResponse due: 2026-12-29\n"
+  },
+  "9779-2542": {
+    "host": "lakeland-ui.example",
+    "client": "Bluebird Logistics",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Bluebird Logistics\nClaimant: Dana Whitlock\nReference: A2215279\nResponse due: 2027-01-10\n"
+  },
+  "7101-2596": {
+    "host": "lakeland-ui.example",
+    "client": "Harbor Foods Inc.",
+    "text": "Lakeland Employment Commission\nNOTICE OF UNEMPLOYMENT CLAIM FILED\n\nEmployer: Harbor Foods Inc.\nClaimant: Lucia Fuentes\nReference: B4151952\nResponse due: 2027-01-19\n"
+  }
+}

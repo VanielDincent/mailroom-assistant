@@ -1,0 +1,18 @@
+flowchart TD
+    S["Letter details"] --> Q1["Could every detail<br/>be read?"]
+    Q1 -->|no| R["REVIEW<br/>a person decides"]
+    Q1 -->|yes| Q2["Has the deadline<br/>passed?"]
+    Q2 -->|yes| R
+    Q2 -->|no| Q3["Is a response<br/>needed?"]
+    Q3 -->|no| F["FILE<br/>nothing to do"]
+    Q3 -->|yes| Q4["Is there<br/>a deadline?"]
+    Q4 -->|no| R
+    Q4 -->|yes| Q5["Reply by post<br/>or on a portal?"]
+    Q5 -->|post| M["MAIL<br/>reply by post"]
+    Q5 -->|portal| Q6["Known website, saved login<br/>and access code?"]
+    Q6 -->|no| R
+    Q6 -->|yes| P["PORTAL<br/>fetch the document"]
+    classDef human fill:#fde8c8,stroke:#b5741a,color:#1c2733
+    classDef code fill:#dcecf7,stroke:#3a6f94,color:#1c2733
+    class R human
+    class S,F,M,P,Q1,Q2,Q3,Q4,Q5,Q6 code

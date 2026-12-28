@@ -1,0 +1,454 @@
+{
+  "letter-01.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Bluebird Logistics",
+      "employee": "Colleen Burke",
+      "reference_number": "H2153650",
+      "due_date": "2027-01-13",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "2533-5422",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-02.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Tom Becker",
+      "reference_number": "E8031986",
+      "due_date": "2027-01-15",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "3363-9858",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-03.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "decision",
+      "client": "Bluebird Logistics",
+      "employee": "Peter Nowak",
+      "reference_number": "A8661210",
+      "due_date": "2027-01-07",
+      "response_method": "portal",
+      "portal_address": "pineridge-portal.example",
+      "access_code": "7428-7521",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-04.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "information",
+      "client": "Harbor Foods Inc.",
+      "employee": null,
+      "reference_number": "A5687865",
+      "due_date": null,
+      "response_method": "none",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "file"
+  },
+  "letter-05.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Bluebird Logistics",
+      "employee": "Aaron Holt",
+      "reference_number": "D9328453",
+      "due_date": "2027-01-09",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "9711-8005",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-06.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "hearing_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Hannah Stowe",
+      "reference_number": "G5671130",
+      "due_date": "2027-01-13",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "7804-6878",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-07.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Joanna Pike",
+      "reference_number": "H5830794",
+      "due_date": "2027-01-13",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "2199-2934",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-08.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Mei Tanaka",
+      "reference_number": "E5167906",
+      "due_date": "2027-01-13",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "3945-4999",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-09.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "claim_notice",
+      "client": "Bluebird Logistics",
+      "employee": "Priya Raman",
+      "reference_number": "B4745328",
+      "due_date": "2027-01-08",
+      "response_method": "portal",
+      "portal_address": "pineridge-portal.example",
+      "access_code": "2013-7499",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-10.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Samir Haddad",
+      "reference_number": "G1657788",
+      "due_date": "2027-01-07",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "2271-6140",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-11.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Marcus Oyelaran",
+      "reference_number": "B8275367",
+      "due_date": "2027-01-09",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "7851-2144",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-12.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "claim_notice",
+      "client": "Bluebird Logistics",
+      "employee": "Derek Vaughn",
+      "reference_number": "E8476611",
+      "due_date": "2027-01-05",
+      "response_method": "portal",
+      "portal_address": "pineridge-portal.example",
+      "access_code": "5662-7320",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-13.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "decision",
+      "client": "Bluebird Logistics",
+      "employee": "Rachel Dunn",
+      "reference_number": "F5441883",
+      "due_date": "2027-01-06",
+      "response_method": "mail",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "mail"
+  },
+  "letter-14.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "hearing_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Luis Cabrera",
+      "reference_number": "G7559047",
+      "due_date": "2027-01-16",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "9134-2320",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-15.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "information",
+      "client": "Bluebird Logistics",
+      "employee": null,
+      "reference_number": "D5016258",
+      "due_date": null,
+      "response_method": "none",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "file"
+  },
+  "letter-16.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Amy Sorensen",
+      "reference_number": "D9020058",
+      "due_date": "2027-01-10",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": null,
+      "unclear_fields": [
+        "access_code"
+      ]
+    },
+    "route": "review"
+  },
+  "letter-17.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "information",
+      "client": "Bluebird Logistics",
+      "employee": null,
+      "reference_number": "F7117575",
+      "due_date": null,
+      "response_method": "none",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "file"
+  },
+  "letter-18.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "decision",
+      "client": "Summit Retail Group",
+      "employee": "Tasha Greene",
+      "reference_number": "A4197897",
+      "due_date": "2027-01-18",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "2103-4420",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-19.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "tax_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": null,
+      "reference_number": "F4737842",
+      "due_date": "2027-01-13",
+      "response_method": "mail",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "mail"
+  },
+  "letter-20.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Nadia Petrov",
+      "reference_number": "C2964541",
+      "due_date": "2027-01-09",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "9088-1965",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-21.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "hearing_notice",
+      "client": "Summit Retail Group",
+      "employee": "Grace Lindqvist",
+      "reference_number": "A3444044",
+      "due_date": "2027-01-10",
+      "response_method": "portal",
+      "portal_address": "pineridge-portal.example",
+      "access_code": "7864-9758",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-22.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "tax_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": null,
+      "reference_number": "A9860206",
+      "due_date": "2027-01-13",
+      "response_method": "mail",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "mail"
+  },
+  "letter-23.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Beth Carmichael",
+      "reference_number": "D7312081",
+      "due_date": "2027-01-09",
+      "response_method": "mail",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "mail"
+  },
+  "letter-24.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Victor Lam",
+      "reference_number": "H1032016",
+      "due_date": "2027-01-10",
+      "response_method": "portal",
+      "portal_address": "northstate-claims-login.example",
+      "access_code": "8855-6636",
+      "unclear_fields": []
+    },
+    "route": "review"
+  },
+  "letter-25.jpg": {
+    "letter": {
+      "sender": "Pine Ridge Workforce Agency",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Kofi Mensah",
+      "reference_number": "B9188423",
+      "due_date": "2027-01-11",
+      "response_method": "mail",
+      "portal_address": null,
+      "access_code": null,
+      "unclear_fields": []
+    },
+    "route": "mail"
+  },
+  "letter-26.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "hearing_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Omar Siddiqui",
+      "reference_number": "C3538365",
+      "due_date": "2027-01-06",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "4800-4822",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-27.jpg": {
+    "letter": {
+      "sender": "North State Department of Labor",
+      "letter_type": "decision",
+      "client": "Harbor Foods Inc.",
+      "employee": "Ivan Morales",
+      "reference_number": "B1003913",
+      "due_date": "2027-01-17",
+      "response_method": "portal",
+      "portal_address": "northstate-claims.example",
+      "access_code": "3478-9791",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-28.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Summit Retail Group",
+      "employee": "Jamal Porter",
+      "reference_number": "H7734153",
+      "due_date": "2026-12-29",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "2391-3602",
+      "unclear_fields": []
+    },
+    "route": "review"
+  },
+  "letter-29.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Bluebird Logistics",
+      "employee": "Dana Whitlock",
+      "reference_number": "A2215279",
+      "due_date": "2027-01-10",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "9779-2542",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  },
+  "letter-30.jpg": {
+    "letter": {
+      "sender": "Lakeland Employment Commission",
+      "letter_type": "claim_notice",
+      "client": "Harbor Foods Inc.",
+      "employee": "Lucia Fuentes",
+      "reference_number": "B4151952",
+      "due_date": "2027-01-19",
+      "response_method": "portal",
+      "portal_address": "lakeland-ui.example",
+      "access_code": "7101-2596",
+      "unclear_fields": []
+    },
+    "route": "portal"
+  }
+}
