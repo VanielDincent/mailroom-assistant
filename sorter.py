@@ -1,7 +1,9 @@
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 from models import Letter, WorkItem
+
+HEARING_WARNING = timedelta(days=5)
 
 
 def choose_route(letter: Letter | None, portals: dict, today: date) -> tuple[str, str]:
@@ -16,12 +18,14 @@ def choose_route(letter: Letter | None, portals: dict, today: date) -> tuple[str
         return "file", "No response needed"
     if letter.due_date is None:
         return "review", "Needs a response but has no deadline"
-    if letter.response_method == "mail":
-        return "mail", "Reply by post"
 
     portal = portals.get(letter.portal_address)
-    if portal is None:
+    if letter.response_method == "portal" and portal is None:
         return "review", "Unknown website, possible scam"
+    if letter.letter_type == "hearing_notice" and letter.due_date - today <= HEARING_WARNING:
+        return "review", "Hearing response due soon"
+    if letter.response_method == "mail":
+        return "mail", "Reply by post"
     if letter.client not in portal["logins"]:
         return "review", "No login saved for this client"
     if not letter.access_code:

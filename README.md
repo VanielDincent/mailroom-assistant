@@ -54,7 +54,7 @@ Fill this in after your first real run. Don't use numbers from `--practice`.
 |---|---|---|---|
 | | | | |
 
-Portal letters: 19. Sign-ins needed: 8.
+Documents fetched from portals: 18. Sign-ins needed: 8.
 
 ## Files
 

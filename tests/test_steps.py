@@ -87,7 +87,21 @@ def test_step3_sorting_and_grouping():
     assert by_deadline([*items, unreadable])[0] is unreadable
     groups = group_by_login(items)
     assert len(groups) == 8
-    assert sum(len(group) for group in groups.values()) == 19
+    assert sum(len(group) for group in groups.values()) == 18
+
+
+def test_step3_urgent_hearings_go_to_a_person():
+    from models import Letter
+    from sorter import choose_route
+
+    letter = Letter(**ANSWERS["letter-06.jpg"]["letter"])
+    letter.due_date = date(2027, 1, 9)  # 5 days left
+    assert choose_route(letter, PORTALS, TODAY) == ("review", "Hearing response due soon")
+    letter.portal_address = "unknown-site.example"
+    assert choose_route(letter, PORTALS, TODAY) == ("review", "Unknown website, possible scam")
+    letter.portal_address = ANSWERS["letter-06.jpg"]["letter"]["portal_address"]
+    letter.due_date = date(2027, 1, 10)  # 6 days left
+    assert choose_route(letter, PORTALS, TODAY)[0] == "portal"
 
 
 def test_step4_portal_worker_downloads_everything(tmp_path):

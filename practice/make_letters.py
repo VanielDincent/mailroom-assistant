@@ -107,6 +107,9 @@ def build_specs() -> list[dict]:
     specs[-3].update(host="northstate-claims-login.example", agency=AGENCIES[hosts[0]])
     late_day = date(2026, 12, 15)
     specs[-1].update(mailed=late_day, days=14, due=late_day + timedelta(days=14), relative=False)
+    for spec in specs:  # a hearing due within 5 days of the pretend date goes to a person
+        if spec["kind"] == "hearing_notice" and spec["due"] <= date(2027, 1, 4) + timedelta(days=5):
+            spec["route"] = "review"
     rng.shuffle(specs)
     return specs
 
