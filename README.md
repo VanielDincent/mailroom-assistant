@@ -48,13 +48,9 @@ The work list is saved as `output/report.html`.
 
 ## Results
 
-Fill this in after your first real run. Don't use numbers from `--practice`.
+In practice mode, 18 documents were fetched with 8 sign-ins, and 4 of the 30 letters were sent to a person.
 
-| Model | Details correct | Cost for 30 letters | What I changed |
-|---|---|---|---|
-| | | | |
-
-Documents fetched from portals: 18. Sign-ins needed: 8.
+Reading accuracy with Claude has not been measured yet. Practice mode uses the answer key instead of reading the letters, so its score is always 100%. `score.py` measures the real accuracy after a run without `--practice`.
 
 ## Files
 
